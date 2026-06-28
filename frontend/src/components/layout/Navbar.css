@@ -1,0 +1,50 @@
+.navbar {
+  position: sticky; top: 0; z-index: 100;
+  background: var(--white); border-bottom: 1px solid var(--border);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+.navbar-inner {
+  display: flex; align-items: center; gap: 2rem;
+  height: 64px;
+}
+.navbar-brand {
+  display: flex; align-items: center; gap: 0.5rem;
+  font-size: 1.3rem; font-weight: 800; color: var(--ink);
+  text-decoration: none; flex-shrink: 0;
+}
+.brand-icon { font-size: 1.5rem; }
+.brand-name { color: var(--accent); }
+
+.navbar-links {
+  display: flex; gap: 1.5rem; flex: 1;
+}
+.nav-link {
+  font-size: 0.9rem; font-weight: 600; color: var(--muted);
+  text-decoration: none; transition: color var(--transition);
+  padding: 0.25rem 0;
+}
+.nav-link:hover, .nav-link.active { color: var(--accent); }
+.nav-admin { color: var(--slate); }
+
+.navbar-actions {
+  display: flex; align-items: center; gap: 0.75rem; flex-shrink: 0;
+}
+.nav-user {
+  font-size: 0.85rem; font-weight: 600; color: var(--text);
+}
+.cart-btn {
+  display: flex; align-items: center; gap: 0.4rem;
+  padding: 0.4rem 0.9rem; border-radius: var(--radius);
+  background: var(--surface); border: 1px solid var(--border);
+  font-size: 0.85rem; font-weight: 600; color: var(--text);
+  text-decoration: none; position: relative;
+  transition: all var(--transition);
+}
+.cart-btn:hover { border-color: var(--accent); color: var(--accent); }
+.cart-badge {
+  position: absolute; top: -6px; right: -6px;
+  background: var(--accent); color: white;
+  font-size: 0.7rem; font-weight: 700;
+  width: 18px; height: 18px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+}

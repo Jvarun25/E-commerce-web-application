@@ -1,0 +1,49 @@
+.admin-tabs {
+  display: flex; gap: 0.5rem; margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--border); padding-bottom: 0;
+}
+.tab-btn {
+  border: none; background: none; padding: 0.6rem 1.25rem;
+  font-size: 0.92rem; font-weight: 700; color: var(--muted);
+  cursor: pointer; border-bottom: 2px solid transparent;
+  margin-bottom: -2px; transition: all var(--transition);
+}
+.tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
+.tab-btn:hover { color: var(--text); }
+
+.admin-table-wrap { overflow-x: auto; }
+.admin-table { width: 100%; border-collapse: collapse; }
+.admin-table th {
+  text-align: left; padding: 0.85rem 1rem;
+  font-size: 0.78rem; font-weight: 700; color: var(--muted);
+  text-transform: uppercase; letter-spacing: 0.05em;
+  border-bottom: 2px solid var(--border); background: var(--surface);
+}
+.admin-table td {
+  padding: 0.85rem 1rem; font-size: 0.9rem; color: var(--text);
+  border-bottom: 1px solid var(--border); vertical-align: middle;
+}
+.admin-table tr:last-child td { border-bottom: none; }
+.admin-table tr:hover td { background: var(--surface); }
+.admin-thumb {
+  width: 48px; height: 48px; object-fit: cover; border-radius: 8px;
+  background: var(--surface); border: 1px solid var(--border);
+}
+.out-stock-label { color: var(--error); font-weight: 700; }
+
+.create-product-form { padding: 1.75rem; }
+.create-product-form h2 { font-size: 1.2rem; font-weight: 800; margin-bottom: 1.5rem; color: var(--ink); }
+.form-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.25rem;
+}
+.form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+.form-group label { font-size: 0.8rem; font-weight: 700; color: var(--text); }
+.form-group input, .form-group textarea {
+  padding: 0.6rem 0.85rem; border: 1.5px solid var(--border);
+  border-radius: 8px; font-size: 0.9rem; background: var(--surface);
+  transition: border-color var(--transition);
+}
+.form-group input:focus, .form-group textarea:focus {
+  outline: none; border-color: var(--accent); background: white;
+}
+.form-group textarea { resize: vertical; }

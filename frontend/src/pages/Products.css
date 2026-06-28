@@ -1,0 +1,33 @@
+.products-layout {
+  display: grid; grid-template-columns: 220px 1fr; gap: 2rem; align-items: start;
+}
+.filters-sidebar {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.5rem;
+  display: flex; flex-direction: column; gap: 1.25rem;
+  position: sticky; top: 80px;
+}
+.filter-label { display: block; font-size: 0.8rem; font-weight: 700; color: var(--muted); margin-bottom: 0.4rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.filter-input {
+  width: 100%; padding: 0.55rem 0.8rem;
+  border: 1px solid var(--border); border-radius: 8px;
+  font-size: 0.88rem; background: var(--surface);
+  transition: border-color var(--transition);
+}
+.filter-input:focus { outline: none; border-color: var(--accent); }
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+.pagination {
+  display: flex; align-items: center; justify-content: center;
+  gap: 1rem; margin-top: 2rem;
+}
+.page-info { font-size: 0.88rem; color: var(--muted); }
+
+@media (max-width: 768px) {
+  .products-layout { grid-template-columns: 1fr; }
+  .filters-sidebar { position: static; }
+}
